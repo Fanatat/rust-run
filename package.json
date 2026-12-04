@@ -1,0 +1,14 @@
+{
+  "name": "rust-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RUST RUN — браузерная автомобильная аркада про заезды, металлолом и прокачку.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/smoke.test.mjs"
+  }
+}
