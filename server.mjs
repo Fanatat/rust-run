@@ -6,7 +6,6 @@ const port = Number(process.env.PORT || 4173);
 const pages = new Map([
   ['/', new URL('./index.html', import.meta.url)],
   ['/index.html', new URL('./index.html', import.meta.url)],
-  ['/rust_run.html', new URL('./rust_run.html', import.meta.url)],
 ]);
 
 const server = createServer(async (req, res) => {

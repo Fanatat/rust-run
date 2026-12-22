@@ -4,10 +4,8 @@ import { spawn } from 'node:child_process';
 import vm from 'node:vm';
 
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
-const mirror = await readFile(new URL('../rust_run.html', import.meta.url), 'utf8');
 
-// 1. Базовая целостность HTML и идентичность копии для Google Sites
-assert.equal(html, mirror, 'index.html и rust_run.html должны быть идентичны');
+// 1. Базовая целостность HTML
 assert.ok(html.includes('RUST RUN'), 'Заголовок игры RUST RUN присутствует');
 
 // 2. Синтаксическая проверка встроенного JavaScript
